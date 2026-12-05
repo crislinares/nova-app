@@ -1,0 +1,1 @@
+{"name":"nova-app","version":"1.0.0","description":"Nova app built with Capacitor","scripts":{"build":"echo \"Web assets are in www\""},"dependencies":{"@capacitor/android":"^6.0.0","@capacitor/cli":"^6.0.0","@capacitor/core":"^6.0.0"}}
